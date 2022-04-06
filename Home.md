@@ -108,7 +108,7 @@ go back to 2013
 ‎
 
 
-## Legalese things I guess
+## Legalese things
 
 ### Can I copy/modify Wrapper: Offline?
 Absolutely! We're completely alright with it. and if you want to change something or make your own modifications or whatever, please feel free! Just about everything in Offline is under the MIT license, except for the original GoAnimate code (obviously) and ungoogled-chromium (which is under the BSD 3-Clause license). If you do make changes, feel free to let us know via our discord and we may consider putting them in official releases :)
