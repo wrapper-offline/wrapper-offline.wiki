@@ -16,6 +16,7 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
   - JSON support for POST body parser
   - Local database for asset info
   - Better logging to the console/error catching
+  - User folders are created if they don't exist
 ### Changed
   - Char thumbs now load the files instead of being generated
   - Improved CSS
