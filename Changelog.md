@@ -35,6 +35,7 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
   - Polly voices
   - Acapela voices (thanks VisualPlugin!)
   - Character scaling from the CC
+  - Lil' Peepz handheld props
   - Node crash window now lets you type into it
   - Major parsing issues
 
