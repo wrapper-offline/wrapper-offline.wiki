@@ -29,6 +29,7 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
   - Removed Victoria from MCW
   - Removed source code of the included dependencies (get it online)
   - Removed the need for http-server, Wrapper just starts 2 servers.
+  - Removed custom actions
   - Node.js installer is now 17.7.1
   - Included FFDec is now 15.1.0
 ### Fixed
