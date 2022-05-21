@@ -15,28 +15,27 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
     - Dark mode
   - JSON support for POST body parser
   - Local database for asset info
-  - Better logging to the console/error catching
+  - Better logging to the console/error handling
   - User folders are created if they don't exist
 ### Changed
-  - Char thumbs now load the files instead of being generated
   - Improved CSS
   - Movie/char/asset ids are just random strings
   - Flash page generation uses Eta.js
   - Remade character uploading
-  - Replaced VFProxy with a real fix
-  - Removed build numbering (fuck you xom!)
-  - Removed the useless .sh files in the wrapper folder
+  - Replaced VFProxy with a better fix
+  - Removed the .sh files in the wrapper folder
   - Removed Google Wavenet voices
   - Removed IBM Watson voices
   - Removed Victoria from MCW
-  - Removed source code (get it online)
+  - Removed source code of the included dependencies (get it online)
+  - Removed the need for http-server, Wrapper just starts 2 servers.
   - Node.js installer is now 17.7.1
   - Included FFDec is now 15.1.0
 ### Fixed
   - Polly voices
   - Acapela voices (thanks VisualPlugin!)
   - Character scaling from the CC
-  - Node crash windows now let you type into them
+  - Node crash window now lets you type into it
   - Major parsing issues
 
 ## Version 1.2.3 - 2021-03-06 - i am HUNGRY FOR UPDATES!!!
