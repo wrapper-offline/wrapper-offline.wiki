@@ -26,9 +26,9 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
   - Removed the .sh files in the wrapper folder
   - Removed Google Wavenet voices
   - Removed IBM Watson voices
-  - Removed Victoria from MCW
+  - Removed Victoria from MCW (zoophile)
   - Removed source code of the included dependencies (get it online)
-  - Removed the need for http-server, Wrapper just starts 2 servers.
+  - Merged the asset server and API, removing the need for http-server.
   - Removed custom actions
   - Node.js installer is now 17.7.1
   - Included FFDec is now 15.1.0
