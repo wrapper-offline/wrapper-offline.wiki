@@ -17,6 +17,7 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
   - Local database for asset info
   - Better logging to the console/error handling
   - User folders are created if they don't exist
+  - Movie deleting/repairing
 ### Changed
   - Improved CSS
   - Movie/char/asset ids are just random strings
@@ -26,7 +27,7 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
   - Removed the .sh files in the wrapper folder
   - Removed Google Wavenet voices
   - Removed IBM Watson voices
-  - Removed Victoria from MCW (zoophile)
+  - Removed Victoria from MCW, she's a zoophile
   - Removed source code of the included dependencies (get it online)
   - Merged the asset server and API, removing the need for http-server.
   - Removed custom actions
