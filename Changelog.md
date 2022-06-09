@@ -18,6 +18,7 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
   - Better logging to the console/error handling
   - User folders are created if they don't exist
   - Movie deleting/repairing
+  - Headgears/heads
 ### Changed
   - Improved CSS
   - Movie/char/asset ids are just random strings
@@ -27,14 +28,14 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
   - Removed the .sh files in the wrapper folder
   - Removed Google Wavenet voices
   - Removed IBM Watson voices
-  - Removed Victoria from MCW, she's a zoophile
+  - Removed Victoria from MCW; she's a zoophile
   - Removed source code of the included dependencies (get it online)
   - Merged the asset server and API, removing the need for http-server.
   - Removed custom actions
   - Node.js installer is now 17.7.1
   - Included FFDec is now 15.1.0
 ### Fixed
-  - Polly voices
+  - Polly voices - this happened twice in development
   - Acapela voices (thanks VisualPlugin!)
   - Character scaling from the CC
   - Lil' Peepz handheld props
