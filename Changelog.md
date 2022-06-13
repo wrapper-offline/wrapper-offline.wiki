@@ -19,6 +19,7 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
   - User folders are created if they don't exist
   - Movie deleting/repairing
   - Headgears/heads
+  - Mic recording
 ### Changed
   - Improved CSS
   - Movie/char/asset ids are just random strings
