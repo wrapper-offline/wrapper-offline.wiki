@@ -7,6 +7,7 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
   - nothing
 ### Changed
   - The API uses my new module HTTPz, which is like Express but with just the routing and extra methods.
+  - The database methods are now locked down to `select`, `update`, etc. instead of it being like a normal array.
   - The request logging has been updated to show response times and status codes.
 ### Fixed
   - nothing
@@ -29,6 +30,7 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
   - Movie deleting/repairing
   - Headgears/heads
   - Mic recording
+  - You can now access the videomaker tutorial by adding `&tutorial=1` to the end of the URL.
 ### Changed
   - Improved CSS
   - Movie/char/asset ids are just random strings
