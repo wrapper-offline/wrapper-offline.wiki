@@ -7,6 +7,10 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
   - Cross-platform support. (Hasn't been tested on MacOS at the time of writing this.)
   - Support for importing sound formats other than MP3s.
   - File type checking during the importing process.
+  - Reimplemented It'sJay's LVM mods.
+    - Toon Adventure CC fix.
+    - Head/Headgear fix.
+  - Moved settings from the old Batch files to the new settings page.
 ### Changed
   - The API uses my new module HTTPz, which is like Express but with just the routing and extra methods.
   - The database methods are now locked down to `select`, `update`, etc. instead of it being like a normal array.
