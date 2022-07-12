@@ -2,9 +2,11 @@
 # Wrapper: Offline Changelog
 This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~~somewhat but not really~~ adheres to [Semantic Versioning](https://semver.org/). If you have no idea what that means, basically this changelog is formatted in a specific consistent way, and version numbers are formatted as X.Y.Z, X being a major not-backwards-compatible update, Y being a feature update, and X being bug fixes.
 
-## Version 2.0.0 - 2022-??-?? - ease of use/stability updates
+## Version 2.0.0 - 2024-09-21 - ease of use/stability updates
 ### Added
   - Cross-platform support. (Hasn't been tested on MacOS at the time of writing this.)
+  - Support for importing sound formats other than MP3s.
+  - File type checking during the importing process.
 ### Changed
   - The API uses my new module HTTPz, which is like Express but with just the routing and extra methods.
   - The database methods are now locked down to `select`, `update`, etc. instead of it being like a normal array.
@@ -12,7 +14,7 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
 ### Fixed
   - Bug where custom assets kept getting cached.
 
-## Version 1.3.0 - 2022-07-?? - the features everyone wants
+## Version 1.3.0 - 2022-07-04 - the features everyone wants
 ### Added
   - Auto-update feature with Git
   - Better method of passing config.bat settings to node
