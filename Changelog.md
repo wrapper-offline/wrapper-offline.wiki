@@ -10,7 +10,9 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
   - Reimplemented It'sJay's LVM mods.
     - Toon Adventure CC fix.
     - Head/Headgear fix.
+  - Watermarks, with full support for the other 4 default watermarks.
   - Moved settings from the old Batch files to the new settings page.
+  - Asset management through the settings page.
 ### Changed
   - The API uses my new module HTTPz, which is like Express but with just the routing and extra methods.
   - The database methods are now locked down to `select`, `update`, etc. instead of it being like a normal array.
