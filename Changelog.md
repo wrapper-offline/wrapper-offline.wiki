@@ -10,6 +10,10 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
   - Reimplemented It'sJay's LVM mods.
     - Toon Adventure CC fix.
     - Head/Headgear fix.
+  - More LVM mods!
+    - Enabled the null option for more CC components.
+    - The CC Browser shows the stock char categories on *all* themes.
+    - Disabled title case in the stock char categories.
   - Watermarks, with full support for the other 4 default watermarks.
   - Moved settings from the old Batch files to the new settings page.
   - Asset management through the settings page.
@@ -18,6 +22,7 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
   - The API uses my new module HTTPz, which is like Express but with just the routing and extra methods.
   - The database methods are now locked down to `select`, `update`, etc. instead of it being like a normal array.
   - The request logging has been updated to show response times and status codes.
+  - Reorganized Mega Comedy World.
 ### Fixed
   - Asset titles are sanitized now.
   - Bug where custom assets kept getting cached.
