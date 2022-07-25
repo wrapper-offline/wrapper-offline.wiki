@@ -26,6 +26,7 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
 ### Fixed
   - Asset titles are sanitized now.
   - Bug where custom assets kept getting cached.
+  - Business Friendly character creator. (thanks KrisAnimate!)
 
 ## Version 1.3.0 - 2022-07-04 - the features everyone wants
 ### Added
