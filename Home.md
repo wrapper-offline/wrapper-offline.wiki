@@ -46,11 +46,11 @@ Wrapper: Offline credits:
 | -------------------- | -------------------------------------------------------|
 | GoTest334 (PL)       | Current Project Lead                                   |
 | Blukas/GoTube (D)    | Beta testing, Mega Comedy World 2                      |
-| sparrkz (D)          | Fixing 1.2.3 to actually work, truncated themelist     |
 | octanuary (D)        | Real importing, starters, text-to-speech voices        |
-| 2Epik4u (D)          | Stuff                                                  |
-| Benson (Child Groom) | Wrapper: Offline original Founder.                     |
+| 2Epik4u              | Many quality of life improvements                      |
+| Benson               | Wrapper: Offline original Founder.                     |
 | NathanSaturnBOI      | Logo                                                   |
+| sparrkz              | Fixing 1.2.3 to actually work, truncated themelist     |
 | VisualPlugin         | Text to speech voices                                  |
 | creepyjokes2000      | Waveform fix, improved actions                         |
 | JoshAnimate          | Headgear fix                                           |
