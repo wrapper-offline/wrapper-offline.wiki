@@ -4,7 +4,7 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
 
 ## Version 2.0.0 - 2024-09-21 - ease of use/stability updates
 ### Added
-  - Cross-platform support. (Hasn't been tested on MacOS at the time of writing this.)
+  - Cross-platform support
   - Support for importing sound formats other than MP3s
   - File type checking during the importing process
   - Reimplemented It'sJay's LVM mods
