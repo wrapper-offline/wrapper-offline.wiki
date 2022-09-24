@@ -5,29 +5,29 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
 ## Version 2.0.0 - 2024-09-21 - ease of use/stability updates
 ### Added
   - Cross-platform support. (Hasn't been tested on MacOS at the time of writing this.)
-  - Support for importing sound formats other than MP3s.
-  - File type checking during the importing process.
-  - Reimplemented It'sJay's LVM mods.
-    - Toon Adventure CC fix.
-    - Head/Headgear fix.
+  - Support for importing sound formats other than MP3s
+  - File type checking during the importing process
+  - Reimplemented It'sJay's LVM mods
+    - Toon Adventure CC fix
+    - Head/Headgear fix
   - More LVM mods!
-    - Enabled the null option for more CC components.
-    - The CC Browser shows the stock char categories on *all* themes.
-    - Disabled title case in the stock char categories.
-  - Watermarks, with full support for the other 4 default watermarks.
-  - Moved settings from the old Batch files to the new settings page.
-  - Asset management through the settings page.
-  - Added a widescreen toggle.
-  - The option to copy a character from the id.
+    - Enabled the null option for more CC components
+    - The CC Browser shows the stock char categories on *all* themes
+    - Disabled title case in the stock char categories
+  - Watermarks, with full support for the other 4 default watermarks
+  - Moved settings from the old Batch files to the new settings page
+  - Asset management through the settings page
+  - Added a widescreen toggle
+  - The option to copy a character from the id
 ### Changed
-  - The API uses my new module HTTPz, which is like Express but with just the routing and extra methods.
-  - The database methods are now locked down to `select`, `update`, etc. instead of it being like a normal array.
-  - The request logging has been updated to show response times and status codes.
-  - Reorganized Mega Comedy World.
+  - The API uses my new module HTTPz, which is like Express but with just the routing and extra methods
+  - The database methods are now locked down to `select`, `update`, etc. instead of it being like a normal array
+  - The request logging has been updated to show response times and status codes
+  - Reorganized Mega Comedy World
 ### Fixed
-  - Asset titles are sanitized now.
-  - Better error catching.
-  - Bug where custom assets kept getting cached.
+  - Asset titles are sanitized now
+  - Better error catching, mainly for TTS
+  - Bug where custom assets kept getting cached
   - Business Friendly character creator. (thanks KrisAnimate!)
 
 ## Version 1.3.0 - 2022-07-04 - the features everyone wants
