@@ -4,12 +4,20 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
 
 ## Version 2.0.0 - 2024-09-21 - ease of use/stability updates
 ### Added
+  - Movie uploading again
+### Changed
+### Fixed
+  - Fixed a potential bug where saved character ids follow the same format as stock characters
+
+## Version 2.0.0 - 2024-09-21 - ease of use/stability updates
+### Added
   - Cross-platform support
   - Support for importing sound formats other than MP3s
   - File type checking during the importing process
   - Reimplemented It'sJay's LVM mods
     - Toon Adventure CC fix
     - Head/Headgear fix
+    - Expanded color palette
   - More LVM mods!
     - Enabled the null option for more CC components
     - The CC Browser shows the stock char categories on *all* themes
