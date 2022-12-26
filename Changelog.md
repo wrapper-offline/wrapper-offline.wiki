@@ -5,6 +5,7 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
 ## Version 2.1.0 - never - community feedback will have a big part in this update
 ### Added
   - Movie uploading again
+  - Space keybind for the video player
 ### Changed
 ### Fixed
   - Fixed a potential bug where saved character IDs follow the same format as stock characters
