@@ -9,6 +9,7 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
 ### Changed
 ### Fixed
   - Fixed a potential bug where saved character IDs follow the same format as stock characters
+  - Wrapper would only start with port 4343 and not the one in config.json
 
 ## Version 2.0.0 - 2024-09-21 - ease of use/stability updates
 ### Added
