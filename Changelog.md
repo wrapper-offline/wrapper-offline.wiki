@@ -6,6 +6,7 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
 ### Added
   - Movie/starter uploading again
   - Space keybind for the video player
+  - Starter editing/playing
 ### Changed
 ### Fixed
   - Fixed a potential bug where saved character IDs follow the same format as stock characters
