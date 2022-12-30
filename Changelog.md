@@ -4,7 +4,7 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
 
 ## Version 2.1.0 - never - community feedback will have a big part in this update
 ### Added
-  - Movie uploading again
+  - Movie/starter uploading again
   - Space keybind for the video player
 ### Changed
 ### Fixed
