@@ -14,7 +14,7 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
   - Wrapper would only start with port 4343 and not the one in config.json
   - Truncated themelist didn't apply to the create page
 
-## Version 2.0.0 - hopefully by 2023-01-22 - ease of use/stability updates
+## Version 2.0.0 - 2023-01-21 - ease of use/stability updates
 ### Added
   - Cross-platform support
   - Support for importing sound formats other than MP3s
