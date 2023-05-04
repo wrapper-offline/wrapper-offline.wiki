@@ -5,14 +5,19 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
 ## Version 2.1.0 - never - community feedback will have a big part in this update
 ### Added
   - Movie/starter uploading again
-  - Space keybind for the video player
+  - Space keybind for the Video Player
   - Starter editing/playing
+  - Added the exit button in the Video Maker
+  - Added the Wix watermark
+  - Log files
 ### Changed
   - Got rid of the Coding style from 2.0.0
 ### Fixed
   - Fixed a potential bug where saved character IDs follow the same format as stock characters
   - Wrapper would only start with port 4343 and not the one in config.json
   - Truncated themelist didn't apply to the create page
+  - Zoom/DevTools shortcuts
+  - Voiceforge, Acapela, and IVONA voices (thanks unicom#0001!)
 
 ## Version 2.0.0 - 2023-01-21 - ease of use/stability updates
 ### Added
