@@ -9,6 +9,7 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
   - Starter editing/playing
   - Added the exit button in the Video Maker
   - Added the Wix watermark
+  - Movie searching in the Video List
   - Log files
 ### Changed
   - Got rid of the Coding style from 2.0.0
