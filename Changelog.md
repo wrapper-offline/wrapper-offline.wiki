@@ -2,7 +2,7 @@
 # Wrapper: Offline Changelog
 This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~~somewhat but not really~~ adheres to [Semantic Versioning](https://semver.org/). If you have no idea what that means, basically this changelog is formatted in a specific consistent way, and version numbers are formatted as X.Y.Z, X being a major not-backwards-compatible update, Y being a feature update, and X being bug fixes.
 
-## Version 2.1.0 - never - community feedback will have a big part in this update
+## Version 2.1.0 - 2023 - qol updates
 ### Added
   - Movie/starter uploading again
   - Space keybind for the Video Player
