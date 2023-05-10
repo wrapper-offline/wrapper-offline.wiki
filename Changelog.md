@@ -12,7 +12,6 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
   - Movie searching in the Video List
   - Log files
 ### Changed
-  - Got rid of the Coding style from 2.0.0
 ### Fixed
   - Fixed a potential bug where saved character IDs follow the same format as stock characters
   - Wrapper would only start with port 4343 and not the one in config.json
