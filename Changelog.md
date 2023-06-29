@@ -11,12 +11,16 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
   - Added the Wix watermark
   - Movie searching in the Video List
   - Log files
+  - Background flipping
+  - Character creator window in the LVM
 ### Changed
+  - Removed Discord rich presence
 ### Fixed
-  - Fixed a potential bug where saved character IDs follow the same format as stock characters
+  - Fixed a potential bug where saved character IDs could follow the same format as stock characters
   - Wrapper would only start with port 4343 and not the one in config.json
   - Truncated themelist didn't apply to the create page
   - Zoom/DevTools shortcuts
+  - Missing language names
   - Voiceforge, Acapela, and IVONA voices (thanks unicom#0001!)
 
 ## Version 2.0.0 - 2023-01-21 - ease of use/stability updates
