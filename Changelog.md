@@ -7,12 +7,13 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
   - Movie/starter uploading again
   - Space keybind for the Video Player
   - Starter editing/playing
-  - Added the exit button in the Video Maker
   - Added the Wix watermark
   - Movie searching in the Video List
   - Log files
-  - Background flipping
-  - Character creator window in the LVM
+  - Video Maker mods
+   - Added the exit button in the Video Maker
+   - Background flipping
+   - Character creator window in the LVM
 ### Changed
   - Changed the way IDs are generated
   - Removed Discord rich presence
