@@ -28,7 +28,7 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
   - Cross-platform support
   - Support for importing sound formats other than MP3s
   - File type checking during the importing process
-  - Reimplemented It'sJay's LVM mods
+  - Reimplemented It'sJay's LVM mods from the old 1.3.0
     - Toon Adventure CC fix
     - Head/Headgear fix
     - Expanded color palette
