@@ -18,6 +18,7 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
   - Changed the way IDs are generated
   - Removed Discord rich presence
 ### Fixed
+  - Head prop parsing
   - Wrapper would only start with port 4343 and not the one in config.json
   - Truncated themelist didn't apply to the create page
   - Zoom/DevTools shortcuts
