@@ -44,13 +44,12 @@ Project Lead will have (PL) on their name and developers will have (D) on their 
 Wrapper: Offline credits:
 | Name                 | Contribution                                           |
 | -------------------- | -------------------------------------------------------|
-| GoTest334 (PL)       | Current Project Lead                                   |
-| Blukas/GoTube (D)    | Beta testing, Mega Comedy World 2                      |
-| octanuary (D)        | Real importing, starters, text-to-speech voices        |
+| GoTest334            | Current Project Lead                                   |
+| Blukas/GoTube        | Beta testing, Mega Comedy World 2                      |
+| octanuary            | Real importing, starters, text-to-speech voices        |
 | 2Epik4u              | Many quality of life improvements                      |
-| Benson               | Wrapper: Offline original Founder.                     |
 | NathanSaturnBOI      | Logo                                                   |
-| sparrkz              | Fixing 1.2.3 to actually work, truncated themelist     |
+| samanthawoah         | Fixing 1.2.3 to actually work, truncated themelist     |
 | VisualPlugin         | Text to speech voices                                  |
 | creepyjokes2000      | Waveform fix, improved actions                         |
 | JoshAnimate          | Headgear fix                                           |
