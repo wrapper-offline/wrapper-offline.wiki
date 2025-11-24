@@ -2,28 +2,63 @@
 # Wrapper: Offline Changelog
 This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~~somewhat but not really~~ adheres to [Semantic Versioning](https://semver.org/). If you have no idea what that means, basically this changelog is formatted in a specific consistent way, and version numbers are formatted as X.Y.Z, X being a major not-backwards-compatible update, Y being a feature update, and X being bug fixes.
 
-## Version 2.1.0 - 2023 - qol updates
+## Version 2.1.0 - late 2025 - qol updates
 ### Added
-  - Movie/starter uploading again
-  - Space keybind for the Video Player
-  - Starter editing/playing
-  - Added the Wix watermark
-  - Movie searching in the Video List
+  - Add a sidebar that replaces the header
+  - Add a navigation bar
+  - Add an "About Wrapper" popup when clicking on logo
+  - Add a search bar to the video list
+  - Add a grid view to the video list
+  - Add zoom setting to the video list
+  - Reimplement movie/starter uploading
+  - Add options to edit and play starters
+  - Add a watermark manager to the settings window
+  - Add download button in the character creator
+  - Add drag-and-drop character uploading
+  - Add support for more file types in asset importer
+  - Add option to import video files as sound assets
+  - Add missing theme icons in the studio
+  - Add an exit button to the studio
+  - Add option to flip backdrops
+  - Add embedded CC to the studio
+  - Add timeline scaling options
+  - Add pre-generated stock character thumbnails
+  - Add Charlie Kirk stock character
+  - Add missing language names
   - Log files
-  - Video Maker mods
-   - Added the exit button in the Video Maker
-   - Background flipping
-   - Character creator window in the LVM
+### Removed
+  - Remove Discord rich presence
+  - Remove TTS ad in the studio
 ### Changed
-  - Changed the way IDs are generated
-  - Removed Discord rich presence
+  - Move settings page to a window
+  - Convert source code to TypeScript
+  - Build system now utilizes esbuild
+  - Rewrite frontend in the Vue framework
+  - Change method of generating IDs
+  - Merge Blood on the Dance Floor into Lil Peepz
+  - Stock characters are dynamically added to theme XMLs
 ### Fixed
-  - Head prop parsing
-  - Wrapper would only start with port 4343 and not the one in config.json
-  - Truncated themelist didn't apply to the create page
-  - Zoom/DevTools shortcuts
-  - Missing language names
-  - Voiceforge, Acapela, and IVONA voices (thanks unicom#0001!)
+  - Fix head props not being parsed correctly when zipping movie
+  - Fix Wrapper starting with incorrect port
+  - Fix truncated themelist not applying to create window
+  - Fix Zoom/DevTools shortcuts
+  - Fix text-to-speech voices
+  - Fix movies failing to load when assets are missing
+  - Fix "save and close" button in the studio
+
+## Version 2.0.1 - 2025-01-19 - Emergency Hotfix
+### Added
+  - Add TikTok text-to-speech voices
+### Removed
+  - Remove Business Friendly
+### Changed
+  - Replace GoAnimate watermark with Wrapper: Offline watermark
+  - Redesign video previewer
+### Fixed
+  - Fix movie autosaving
+  - Fix bug where imported video files would have no height or width
+  - Fix TTS generation (thanks unicom!)
+  - Fix full-screen mode in the video player
 
 ## Version 2.0.0 - 2023-01-21 - ease of use/stability updates
 ### Added
