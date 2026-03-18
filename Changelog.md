@@ -2,7 +2,7 @@
 # Wrapper: Offline Changelog
 This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~~somewhat but not really~~ adheres to [Semantic Versioning](https://semver.org/). If you have no idea what that means, basically this changelog is formatted in a specific consistent way, and version numbers are formatted as X.Y.Z, X being a major not-backwards-compatible update, Y being a feature update, and X being bug fixes.
 
-## Version 2.1.0 - late 2025 - qol updates
+## Version 2.1.0 - 2026-03-18 - qol updates
 ### Added
   - Add a sidebar that replaces the header
   - Add a navigation bar
@@ -45,6 +45,7 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
   - Fix text-to-speech voices
   - Fix movies failing to load when assets are missing
   - Fix "save and close" button in the studio
+  - Patch animation SWFs to use unsigned libraries
 
 ## Version 2.0.1 - 2025-01-19 - Emergency Hotfix
 ### Added
