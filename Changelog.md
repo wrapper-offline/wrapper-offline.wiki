@@ -23,7 +23,7 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
   - Add embedded CC to the studio
   - Add timeline scaling options
   - Add pre-generated stock character thumbnails
-  - Add Charlie Kirk stock character
+  - Add Lil Peepz stock characters
   - Add missing language names
   - Log files
 ### Removed
