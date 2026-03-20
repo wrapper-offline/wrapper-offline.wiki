@@ -5,6 +5,8 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
 ## Version 2.2.0 - TBD - ??
 ### Added
   - Add missing ReadLoud voices
+  - Add option for preferred Polly engine
+  - Add live updating for menu bar visibility preference
 ### Changed
   - Upgrade ffmpeg and ffprobe
   - Replace mp3-duration with ffprobe
