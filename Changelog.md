@@ -3,14 +3,14 @@
 This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~~somewhat but not really~~ adheres to [Semantic Versioning](https://semver.org/). If you have no idea what that means, basically this changelog is formatted in a specific consistent way, and version numbers are formatted as X.Y.Z, X being a major not-backwards-compatible update, Y being a feature update, and X being bug fixes.
 
 ## Version 2.2.0 - TBD - ??
-## Added
+### Added
   - Add missing ReadLoud voices
-## Changed
+### Changed
   - Upgrade ffmpeg and ffprobe
   - Replace mp3-duration with ffprobe
   - Break up TTS engines into separate modules
   - Replace Flash-based character list with HTML version
-## Fixed
+### Fixed
   - Fix bug where databases wouldn't upgrade
 
 ## Version 2.1.0 - 2026-03-18 - qol updates
