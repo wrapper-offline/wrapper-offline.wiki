@@ -12,6 +12,7 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
   - Replace mp3-duration with ffprobe
   - Break up TTS engines into separate modules
   - Replace Flash-based character list with HTML version
+  - Remove theme restrictions on handheld/head/headgear props
 ### Fixed
   - Fix bug where databases wouldn't upgrade
 
