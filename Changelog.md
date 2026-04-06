@@ -18,6 +18,7 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
   - Remove theme restrictions on handheld/head/headgear props
 ### Fixed
   - Fix bug where databases wouldn't upgrade
+  - Fix app icon
 
 ## Version 2.1.0 - 2026-03-18 - qol updates
 ### Added
