@@ -8,6 +8,8 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
   - Add option for preferred Polly engine
   - Add live updating for menu bar visibility preference
   - Add support for uploading animated GIFs
+  - Add previews for SWF watermarks
+  - Add drag and drop capability to the watermark manager
 ### Changed
   - Upgrade ffmpeg and ffprobe binaries
   - Replace mp3-duration with ffprobe
@@ -19,6 +21,7 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
 ### Fixed
   - Fix bug where databases wouldn't upgrade
   - Fix app icon
+  - Fix default watermark reverting when closing and reopening settings
 
 ## Version 2.1.0 - 2026-03-18 - qol updates
 ### Added
