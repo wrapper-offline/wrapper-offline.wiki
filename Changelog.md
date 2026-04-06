@@ -7,9 +7,12 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
   - Add missing ReadLoud voices
   - Add option for preferred Polly engine
   - Add live updating for menu bar visibility preference
+  - Add support for uploading animated GIFs
 ### Changed
   - Upgrade ffmpeg and ffprobe binaries
   - Replace mp3-duration with ffprobe
+  - Replace sharp with ffmpeg
+  - Remove fluent-ffmpeg due to deprecation
   - Break up TTS engines into separate modules
   - Replace Flash-based character list with HTML version
   - Remove theme restrictions on handheld/head/headgear props
