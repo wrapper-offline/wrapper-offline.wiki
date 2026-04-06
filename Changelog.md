@@ -22,6 +22,9 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
   - Fix bug where databases wouldn't upgrade
   - Fix app icon
   - Fix default watermark reverting when closing and reopening settings
+  - Fix studio throwing error when duplicating audio
+  - Fix deleted entries not being removed from list selections
+  - Fix large video zips not compressing correctly
 
 ## Version 2.1.0 - 2026-03-18 - qol updates
 ### Added
