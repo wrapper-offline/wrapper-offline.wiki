@@ -11,6 +11,7 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
   - Add support for uploading animated GIFs
   - Add previews for SWF watermarks
   - Add drag and drop capability to the watermark manager
+  - Add shortcut for inverting a list selection (Ctrl+Shift+A)
 ### Changed
   - Upgrade ffmpeg and ffprobe binaries
   - Replace mp3-duration with ffprobe
