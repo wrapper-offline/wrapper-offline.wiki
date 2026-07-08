@@ -19,6 +19,7 @@ This changelog is based off [Keep a Changelog](https://keepachangelog.com) and ~
   - Replace node-zip with adm-zip
   - Remove fluent-ffmpeg due to deprecation
   - Break up TTS engines into separate modules
+  - Update algorithm for ID generation
   - Redesign settings modal
   - Replace Flash-based character list with HTML version
   - Remove theme restrictions on handheld/head/headgear props
